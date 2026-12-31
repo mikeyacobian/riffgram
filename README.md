@@ -21,7 +21,18 @@ Pangram did not endorse or build this, but I could not have built it without the
 ## Install
 
 ```
+# Claude Code
 git clone https://github.com/mikeyacobian/riffgram ~/.claude/skills/riffgram
+
+# Codex
 git clone https://github.com/mikeyacobian/riffgram ~/.codex/skills/riffgram
+
+# Optional: Pangram MCP server, add to your agent's MCP settings
+https://mcp.pangram.com/mcp
+
+# Optional: or a Pangram API key from your Pangram account
 export PANGRAM_API_KEY=your-key
+
+# Then ask your agent
+run riffgram on this draft
 ```
