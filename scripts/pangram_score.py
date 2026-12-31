@@ -18,7 +18,7 @@ def req(method, path, body=None):
 path = sys.argv[1]
 cap = float(sys.argv[sys.argv.index("--max-usd")+1]) if "--max-usd" in sys.argv else None
 text = open(path).read().strip()
-words = len([w for w in text.split() if any(c.isalnum() for c in w)])
+words = len(text.split())
 cost = math.ceil(words/100)*0.05
 print(f"Estimated cost: ${cost:.2f} for {words} words")
 if cap is not None and cost > cap: sys.exit(f"Stop: over your --max-usd cap of ${cap:.2f}. Nothing was sent.")

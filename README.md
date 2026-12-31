@@ -20,21 +20,50 @@ Pangram did not endorse or build this, but I could not have built it without the
 
 ## Install
 
+### Install (recommended)
+
 ```
-# Claude Code, Codex, and other agents
-npx skills add mikeyacobian/riffgram
+npx skills add mikeyacobian/riffgram -g -a claude-code -a codex
+```
 
-# Or by hand
-git clone https://github.com/mikeyacobian/riffgram ~/.claude/skills/riffgram   # Claude Code
-git clone https://github.com/mikeyacobian/riffgram ~/.agents/skills/riffgram   # Codex
+### Or install by hand
 
-# Optional: Pangram MCP server, add to your agent's MCP settings
+**Claude Code**
+
+```
+git clone https://github.com/mikeyacobian/riffgram ~/.claude/skills/riffgram
+```
+
+**Codex**
+
+```
+git clone https://github.com/mikeyacobian/riffgram ~/.agents/skills/riffgram
+```
+
+### Pangram (optional)
+
+**MCP (sign in to Pangram when adding)**
+
+```
 https://mcp.pangram.com/mcp
+```
 
-# Optional: or a Pangram API key from your Pangram account
-export PANGRAM_API_KEY=your-key
+**Or [API key](https://www.pangram.com/apikey)**
 
-# Run it
-/riffgram    # Claude Code
-$riffgram    # Codex
+```
+read -rs PANGRAM_API_KEY && export PANGRAM_API_KEY
+```
+
+### Run
+
+**Claude Code**
+
+```
+/riffgram <pasted draft or file path>
+```
+
+**Codex**
+
+```
+$riffgram <pasted draft or file path>
 ```
